@@ -1,0 +1,19 @@
+{
+  "name": "wonkka/wonkka-php",
+  "description": "The official PHP SDK for the Wonkka API.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://wonkka.app/developers",
+  "support": { "source": "https://github.com/senit-labs/wonkka-php" },
+  "keywords": ["wonkka", "api", "sdk", "whatsapp", "orders", "bookings"],
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Wonkka\\": "src/"
+    }
+  }
+}
