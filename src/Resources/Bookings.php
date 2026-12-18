@@ -77,6 +77,30 @@ final class Bookings
     }
 
     /**
+     * Preview repeating a booking.
+     *
+     * @param array<string, mixed> $body The `BookingRepeatPreviewCreate` object.
+     * @return array<string, mixed> The `BookingRepeatPreview` object.
+     * @throws \Wonkka\WonkkaException
+     */
+    public function previewRepeat(string $id, array $body): array
+    {
+        return $this->http->request('POST', '/bookings/' . HttpClient::pathId($id) . '/repeat/preview', [], $body);
+    }
+
+    /**
+     * Repeat a booking.
+     *
+     * @param array<string, mixed> $body The `BookingRepeatCreate` object.
+     * @return array<string, mixed> The `BookingRepeat` object.
+     * @throws \Wonkka\WonkkaException
+     */
+    public function repeat(string $id, array $body): array
+    {
+        return $this->http->request('POST', '/bookings/' . HttpClient::pathId($id) . '/repeat', [], $body);
+    }
+
+    /**
      * Reschedule a booking.
      *
      * @param array<string, mixed> $body The `BookingReschedule` object.

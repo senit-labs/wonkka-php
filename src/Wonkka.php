@@ -22,6 +22,7 @@ final class Wonkka
     public readonly Resources\Products $products;
     public readonly Resources\Discounts $discounts;
     public readonly Resources\Customers $customers;
+    public readonly Resources\Records $records;
     public readonly Resources\Conversations $conversations;
     public readonly Resources\Surveys $surveys;
     public readonly Resources\Assistant $assistant;
@@ -49,6 +50,7 @@ final class Wonkka
         $this->products = new Resources\Products($http);
         $this->discounts = new Resources\Discounts($http);
         $this->customers = new Resources\Customers($http);
+        $this->records = new Resources\Records($http);
         $this->conversations = new Resources\Conversations($http);
         $this->surveys = new Resources\Surveys($http);
         $this->assistant = new Resources\Assistant($http);
