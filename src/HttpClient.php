@@ -12,7 +12,7 @@ namespace Wonkka;
 final class HttpClient
 {
     /** The SDK's version, equal to the tag Packagist reads it from. */
-    public const VERSION = '1.2.1';
+    public const VERSION = '1.3.0';
 
     /** The statuses that say "send it again": nothing was wrong with the request. */
     private const RETRYABLE = [408, 429, 500, 502, 503, 504];
