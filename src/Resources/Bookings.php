@@ -113,6 +113,29 @@ final class Bookings
     }
 
     /**
+     * Retrieve how long a rental can be kept.
+     *
+     * @return array<string, mixed> The `RentalExtension` object.
+     * @throws \Wonkka\WonkkaException
+     */
+    public function retrieveRentalExtension(string $id): array
+    {
+        return $this->http->request('GET', '/bookings/' . HttpClient::pathId($id) . '/extension');
+    }
+
+    /**
+     * Extend a rental.
+     *
+     * @param array<string, mixed> $body The `RentalExtend` object.
+     * @return array<string, mixed> The `Booking` object.
+     * @throws \Wonkka\WonkkaException
+     */
+    public function extendRental(string $id, array $body): array
+    {
+        return $this->http->request('POST', '/bookings/' . HttpClient::pathId($id) . '/extend', [], $body);
+    }
+
+    /**
      * Mark a booking's attendance.
      *
      * @param array<string, mixed> $body The `BookingAttendance` object.
@@ -249,7 +272,7 @@ final class Bookings
     /**
      * Retrieve a service's free times.
      *
-     * @param array{date?: string, date_from?: string, date_to?: string, professional_id?: string} $query
+     * @param array{date?: string, date_from?: string, date_to?: string, professional_id?: string, stay_units?: int} $query
      * @return array<string, mixed> The `Availability` object.
      * @throws \Wonkka\WonkkaException
      */
