@@ -272,7 +272,7 @@ final class Bookings
     /**
      * Retrieve a service's free times.
      *
-     * @param array{date?: string, date_from?: string, date_to?: string, professional_id?: string, stay_units?: int} $query
+     * @param array{date?: string, date_from?: string, date_to?: string, professional_id?: string, stay_units?: int, stay_unit?: 'day'|'night'|'week'|'half_month'|'month'} $query
      * @return array<string, mixed> The `Availability` object.
      * @throws \Wonkka\WonkkaException
      */
