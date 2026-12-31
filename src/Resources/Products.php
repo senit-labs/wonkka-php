@@ -91,6 +91,19 @@ final class Products
     }
 
     /**
+     * Mark products as sold out or available.
+     *
+     * @param array<string, mixed> $body The `ProductAvailabilityRequest` object.
+     * @param array{location_id?: string} $query
+     * @return array<string, mixed> The `ProductAvailabilityList` object.
+     * @throws \Wonkka\WonkkaException
+     */
+    public function setAvailability(array $body, array $query = []): array
+    {
+        return $this->http->request('POST', '/products/availability', $query, $body);
+    }
+
+    /**
      * Mark option answers sold out or back.
      *
      * @param array<string, mixed> $body The `OptionAnswerAvailabilityRequest` object.

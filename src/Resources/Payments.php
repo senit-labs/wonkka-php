@@ -18,7 +18,7 @@ final class Payments
     /**
      * List payments.
      *
-     * @param array{limit?: int, cursor?: string, location_id?: string, status?: 'pending'|'pending_review'|'paid'|'refund_processing'|'refunded'|'disputed'|'failed'|'canceled'|'expired', method?: 'cash'|'bank_transfer'|'card'|'other', paid_after?: string, paid_before?: string, order_id?: string, booking_id?: string, enrollment_id?: string, membership_id?: string, work_order_id?: string, customer_id?: string} $query
+     * @param array{limit?: int, cursor?: string, location_id?: string, status?: 'pending'|'pending_review'|'paid'|'refund_processing'|'refunded'|'disputed'|'failed'|'canceled'|'expired', method?: 'cash'|'bank_transfer'|'card'|'other', paid_after?: string, paid_before?: string, order_id?: string, booking_id?: string, enrollment_id?: string, membership_id?: string, work_order_id?: string, table_reservation_id?: string, customer_id?: string} $query
      * @return array<string, mixed> The `PaymentList` object.
      * @throws \Wonkka\WonkkaException
      */

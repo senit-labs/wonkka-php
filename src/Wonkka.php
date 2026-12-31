@@ -34,6 +34,7 @@ final class Wonkka
     public readonly Resources\Access $access;
     public readonly Resources\Payments $payments;
     public readonly Resources\WorkOrders $workOrders;
+    public readonly Resources\DiningRoom $diningRoom;
     public readonly Resources\Invoices $invoices;
     public readonly Resources\Webhooks $webhooks;
     public readonly Resources\Events $events;
@@ -62,6 +63,7 @@ final class Wonkka
         $this->access = new Resources\Access($http);
         $this->payments = new Resources\Payments($http);
         $this->workOrders = new Resources\WorkOrders($http);
+        $this->diningRoom = new Resources\DiningRoom($http);
         $this->invoices = new Resources\Invoices($http);
         $this->webhooks = new Resources\Webhooks($http);
         $this->events = new Resources\Events($http);
